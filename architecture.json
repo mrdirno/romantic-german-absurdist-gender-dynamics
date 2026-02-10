@@ -1,0 +1,72 @@
+{
+  "book_id": "romantic-german-absurdist-gender-dynamics",
+  "title": "The Hum of the Specimen Jar",
+  "tagline": "In a city of philosophical malaise, a woman's act of charity entangles her with a man who trades in acorns and absurdity, upending her understanding of value, gender, and the fertile ground of impasse.",
+  "target_words": 71768,
+  "actual_words": 71768,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Absurdity of Value and Transaction",
+    "Gender and the Performance of Rationality",
+    "Romantic Yearning in a Disenchanted World",
+    "The Claustrophobia of Social Ritual"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "A Handful of Hard Currency",
+      "words": 6524
+    },
+    {
+      "ch": 2,
+      "title": "The Hinterlands of the Wardrobe",
+      "words": 6524
+    },
+    {
+      "ch": 3,
+      "title": "A Controlled Variable of Mustard",
+      "words": 6524
+    },
+    {
+      "ch": 4,
+      "title": "The Hydraulic Theory of Oppression",
+      "words": 6524
+    },
+    {
+      "ch": 5,
+      "title": "A Confession in Moss and Mortar",
+      "words": 6524
+    },
+    {
+      "ch": 6,
+      "title": "The Weight of a Dead Bird",
+      "words": 6524
+    },
+    {
+      "ch": 7,
+      "title": "The Hum of the Specimen Jar",
+      "words": 6524
+    },
+    {
+      "ch": 8,
+      "title": "A Still Life of Aftermath",
+      "words": 6524
+    },
+    {
+      "ch": 9,
+      "title": "Burnt Sugar and Bitter Grams",
+      "words": 6524
+    },
+    {
+      "ch": 10,
+      "title": "The Trellis and the Green Pressure",
+      "words": 6524
+    },
+    {
+      "ch": 11,
+      "title": "A Pocket of Captured Wind",
+      "words": 6524
+    }
+  ]
+}
